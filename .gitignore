@@ -1,0 +1,10 @@
+archive/*
+archive.zip
+archive/data/*
+!.gitignore
+!.gitkeep
+archive/data/.gitkeep
+archive/data/train/*
+!.gitignore
+archive/data/train/.gitkeep
+archive/data/test/*
